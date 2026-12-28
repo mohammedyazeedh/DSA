@@ -1,3 +1,14 @@
+Recursion:-
+-Reverse a string
+-Fibonachi Sequence
+-check a string is pallindrome
+-check a number is pallindrome
+-search a number in array using linear search
+-sum of the array
+-factorial of the number
+-remove Even numbers in the array
+-Check a number is the power of 2
+
 Binary Search:-
 -binary search using loop
 -binary search using recursion
