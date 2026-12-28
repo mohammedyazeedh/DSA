@@ -1,0 +1,3 @@
+Binary Search:-
+-binary search using loop
+-binary search using recursion
