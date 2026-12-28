@@ -11,3 +11,21 @@ Linked List(Single):-
 -if has cycle find the cycle begining node
 -remove the node coming after a value
 -merge with another linked list
+
+Linked List(Double):-
+-insert
+-display the linked list
+-remove a element by value
+-sum
+-find and remove the mid element
+-reverse
+-remove the odd elements
+-check its pallindrome or not
+-check has cycle
+-if has cycle find the cycle begining node
+-remove the node coming after a value
+-merge with another linked list
+
+Linked List(Circular):-
+-insert
+-display the linked list
