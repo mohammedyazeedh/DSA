@@ -1,0 +1,29 @@
+Queue(array):-
+-enqueue
+-dequeue
+-show the front
+-show the rear
+-display the elements
+
+Queue(linked list):-
+-enqueue
+-dequeue
+-front
+-rear
+-display the elements
+
+QueueUsingStack(array):-
+-transfer from input to output
+-enqueue
+-dequeue
+-show the front
+-show the rear
+-display the nodes
+
+QueueUsingStack(linked list):-
+-transfer from input to output
+-enqueue
+-dequeue
+-show the front
+-show the rear
+-display the nodes

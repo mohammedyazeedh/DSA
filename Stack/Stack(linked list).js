@@ -32,6 +32,10 @@ class Stack{
        this.size--
         return value
     }
+
+     showPeek(){
+        return this.top?this.top.data:null
+    }
     
     display(){
     let current=this.top
@@ -40,10 +44,6 @@ class Stack{
         current=current.next
     }
   }
-    
-    showPeek(){
-        return this.top?this.top.data:null
-    }
 }
 
 // let stack=new Stack()

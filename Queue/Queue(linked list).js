@@ -39,20 +39,20 @@ class Queue {
     return value
   }
 
-  display() {
-    let current = this.front
-    while (current != null) {
-      console.log(current.data)
-      current = current.next
-    }
-  }
-
   showFront() {
     return this.front ? this.front.data : null
   }
 
   showRear() {
     return this.rear ? this.rear.data : null
+  }
+
+  display() {
+    let current = this.front
+    while (current != null) {
+      console.log(current.data)
+      current = current.next
+    }
   }
 }
 

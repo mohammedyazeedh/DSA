@@ -1,0 +1,23 @@
+Stack(array):-
+-push
+-pop
+-peek
+-display the elements
+
+Stack(linked list):-
+-push
+-pop
+-show the peek
+-display the nodes
+
+StackUsingQueue(array):-
+-push
+-pop
+-show the peek
+-display the elements
+
+StackUsingQueue(linked list):-
+-push
+-pop
+-peek
+-display the nodes

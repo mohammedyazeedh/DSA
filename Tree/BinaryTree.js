@@ -10,6 +10,7 @@ class BinaryTree{
     constructor(){
         this.root=null
     }
+
     height(node){
         if(node==null){
             return -1
@@ -19,6 +20,7 @@ class BinaryTree{
         
         return 1+Math.max(left,right)
     }
+
     depth(node,value){
         if(node==null){
             return -1
@@ -36,6 +38,7 @@ class BinaryTree{
         }
         return -1
     }
+
     countLeafs(node){
         if(node==null){
             return 0
@@ -47,6 +50,7 @@ class BinaryTree{
         let right=this.countLeafs(node.right)
         return left+right
     }
+
     sumOfLeafs(node){
         if(node==null){
             return 0
@@ -58,6 +62,7 @@ class BinaryTree{
         let right=this.sumOfLeafs(node.right)
         return left+right
     }
+
     countInternals(node){
         if(node==null){
             return 0
@@ -66,6 +71,47 @@ class BinaryTree{
             return 1+this.countInternals(node.left)+this.countInternals(node.right)
         }
         return 0
+    }
+
+    sum(node){
+        if(node==null){
+            return 0
+        }
+        return node.data+this.sum(node.left)+this.sum(node.right)
+    }
+
+    largest(node){
+        if(node==null){
+            return -Infinity
+        }
+        return Math.max(node.data,this.largest(node.left),this.largest(node.right))
+    }
+
+    inorder(node){
+        if(node==null){
+            return
+        }
+        this.inorder(node.left)
+        console.log(node.data)
+        this.inorder(node.right)
+    }
+
+    preorder(node){
+       if(node==null){
+            return
+        }
+        console.log(node.data)
+        this.preorder(node.left)
+        this.preorder(node.right) 
+    }
+
+    postorder(node){
+       if(node==null){
+            return
+        }
+        this.postorder(node.left)
+        this.postorder(node.right) 
+        console.log(node.data)
     }
 }
 
@@ -82,3 +128,5 @@ class BinaryTree{
 // console.log(tree.sumOfLeafs(tree.root))
 // console.log(tree.countLeafs(tree.root))
 // console.log(tree.countInternals(tree.root))
+// console.log(tree.sum(tree.root))
+// console.log(tree.largest(tree.root))

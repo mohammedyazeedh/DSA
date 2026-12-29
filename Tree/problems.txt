@@ -1,0 +1,11 @@
+Binary Tree:-
+-find the height of the tree
+-find the depth of the specific node
+-count the total no of leafs in the tree
+-find the sum of the total leafs in the tree
+-count the total no of internals in the tree
+-find the sum 
+-find the largest node
+-inorder traversal
+-preorder traversal
+-postorder traversal

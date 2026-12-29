@@ -14,6 +14,10 @@ class Stack{
         let value=this.stack.pop()
         return value
     }
+
+    peek(){
+        return this.stack.length>0?this.stack[this.stack.length-1]:null
+    }
     
     display(){
     for(let i=0;i<this.stack.length;i++){
@@ -21,9 +25,6 @@ class Stack{
     }
   }
     
-    peek(){
-        return this.stack.length>0?this.stack[this.stack.length-1]:null
-    }
 }
 
 // let stack=new Stack()
